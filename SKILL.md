@@ -34,7 +34,7 @@ The idea in one line: **a black photo studio**. The page is unlit. Type, a few h
 - **Homepage:** split hero with object → proof panel → tile head + picker + large window → two show cards → linked windows → tile head + document window → two show cards → tile head + full-width three-part window → bare 3x3 list → one quote → tile head + tab cards + app window → strip of quotes → serif close + ghost name → footer
 - **Feature page:** centred hero with tile → full window with accent line → text beside window → three charcoal cards → second full window → one quote → tab cards + window → price callout → mark close → footer
 - **Product page with more drama:** "rise" hero (window emerging from accent light) → the same middle as a feature page
-- **Pricing:** serif title → switch and scale → plan columns → extra boxes → grouped comparison tables → names → questions → mark close → footer
+- **Pricing:** serif title → switch and scale → plan columns → extra boxes → grouped comparison tables → names → questions → strip of quotes → mark close → footer
 - **Contact / enterprise / waitlist:** lead-gen hero (title and three facts beside a form) → big figures → chart → seals → dotted 3-column figures → story cards → three charcoal cards or more → questions → close with the form again → footer
 - **Local business, event, non-profit:** split hero with object → proof (press, awards, memberships) → tile head + picker of services + window showing the menu/plan/timetable → two show cards → bare 3x3 list → quote → prices as plan columns or a hairline grid → questions → serif close → footer
 
@@ -61,7 +61,10 @@ Accent, name and mark, every word, the 3D form and tile forms, the picker items,
 - No coloured or gradient section backgrounds, no purple-blue gradients, no drop shadows, no glow around cards, no coloured buttons.
 - No bold headings (weight 400), no uppercase headings, no pill badge above the hero title, no emoji.
 - No highlighted "most popular" plan. All plan buttons look the same.
-- One accent phrase per page. Not one per headline.
+- One accent phrase, on a homepage only. On every other page all headlines fade from white to grey.
+- Questions (`.faq`) belong on pricing and contact pages. On homepages and feature pages leave them out unless asked: eight filled rows weigh the page down.
+- Pricing pages stay almost monochrome: no tiles, no accent headline, no product showcase.
+- Keep flow windows airy: 256px nodes, two branches, three rail icons, and one short accent segment on a wire.
 - Do not box everything: the 3x3 list and quotes have no cards.
 - Do not fill the empty space between sections, and do not shrink it.
 - **Don't clone the reference:** no cube of small cubes, no email or developer theme unless the product needs it, no Resend slogans, names or customers.
@@ -72,6 +75,7 @@ Accent, name and mark, every word, the 3D form and tile forms, the picker items,
 - **Lead:** 18/27, `#a1a4a5`. Card text 14/22, same colour. Pure white only for button labels, names and key UI text.
 - **Heads:** centred when a tile or eyebrow sits above; left-aligned above two-column cards and the 3x3 list. Mix both on a page.
 - **Header:** 58px, transparent, no border; it blurs only after scrolling.
+- **No customers yet?** Keep the shape of the proof sections and fill them honestly: awards, memberships, press, places served, or one founder's note in the quote layout.
 - **Actions:** one glass button plus one quiet text action. Never two glass buttons side by side.
 - **Status colours** (`--ok`, `--info`, `--warn`, `--bad`, `--note`) only inside product UI and tick lists.
 

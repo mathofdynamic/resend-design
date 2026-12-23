@@ -9,7 +9,7 @@ Classes come from `assets/studio.css`. The templates show most patterns in place
 |---|---|---|---|
 | Header, footer | `.top`, `.foot` | navigation; homepage footer adds `.lit` | all |
 | Split hero | `.hero.home` | homepage promise + object | home |
-| Centred hero | `.hero.product` + `.light.grid` | feature title + tile | feature |
+| Centred hero | `.hero.product` + `.light.grid > s` | feature title + tile | feature |
 | Page title | `.hero.page` | pricing, index and company pages | pricing |
 | Rising hero | `.hero.rise` + `.aurora` | product page, launch | below |
 | Lead-gen hero | `.hero.lead-gen` + `.form` | contact, demo, waitlist | below |
