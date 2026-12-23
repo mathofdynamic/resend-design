@@ -25,13 +25,23 @@ The idea in one line: **a black photo studio**. The page is unlit. Type, a few h
 ## Step 2: build
 1. Copy the closest template to your output file: `assets/template-home.html` (homepage), `assets/template-feature.html` (product or feature page), `assets/template-pricing.html` (pricing). For contact/enterprise, launch and index pages start from the closest one and use snippets in `references/sections.md`.
 2. Set the BRAND block. Leave the PASTE markers alone and do not edit the pasted CSS. Page-specific CSS goes in the BRAND `<style>`.
-3. Keep, drop, reorder or add sections by their ROLE comment. **Keep the page long**: a homepage has 11 to 14 sections, a feature page 8 or 9, pricing 9 to 11.
+3. Keep, drop, reorder or add sections by their ROLE comment. **Keep the page long**: a homepage has 10 to 14 sections, a feature page 8 or 9, pricing 9 to 11.
 4. **Rewrite every word**, including UI text inside windows, alt text and the giant footer name.
 5. Redraw the inside of every window for this product. An app has screens; a clinic has a booking view and a treatment plan; a cafe has a menu and an order; a school has a timetable. Never leave code in a window unless the product is for developers.
 6. Run `python3 <skill-dir>/scripts/build.py page.html`, then screenshot at 1440 and 390 and go through the checklist.
 
+## Compose your own page (do this before writing copy)
+The style is shared; the story must be the brand's. A page that walks through the reference's homepage section by section with new nouns is a copy, and fails.
+1. Write the five questions this audience asks, in the order they ask them. Each answer is a section. **That list sets the order**, not the template.
+2. **Invent at least three modules that exist only for this product**, drawn in the same materials (hairline, black, small type, one light): a map, a timetable, a before and after, a route, a score, a menu, a growth chart, a floor plan.
+3. From these five template modules use **at most three** on one page: picker + window, linked windows, document window, three-pane window, tab cards + app window. Developer products may use four.
+4. Move things: put the bare list or the quote early, prices in the middle, or open with the module that matters most right after the hero.
+5. Code-style panels (`.code`) only for developer products. Others use rows, cards, timelines and conversations.
+6. No headline may keep the rhythm of a template headline ("X, step by step", "Fix it once. Fix it properly."). Status pill in the footer only for a service that has a status.
+
 ## Page recipes (by role)
-- **Homepage:** split hero with object → proof panel → tile head + picker + large window → two show cards → linked windows → tile head + document window → two show cards → tile head + full-width three-part window → bare 3x3 list → one quote → tile head + tab cards + app window → strip of quotes → serif close + ghost name → footer
+These are starting points for section types, not a sequence to retrace.
+- **Homepage (software):** split hero with object → proof panel → tile head + picker + large window → two show cards → linked windows → tile head + document window → two show cards → tile head + full-width three-part window → bare 3x3 list → one quote → tile head + tab cards + app window → strip of quotes → serif close + ghost name → footer
 - **Feature page:** centred hero with tile → full window with accent line → text beside window → three charcoal cards → second full window → one quote → tab cards + window → price callout → mark close → footer
 - **Product page with more drama:** "rise" hero (window emerging from accent light) → the same middle as a feature page
 - **Pricing:** serif title → switch and scale → plan columns → extra boxes → grouped comparison tables → names → questions → strip of quotes → mark close → footer
@@ -82,6 +92,7 @@ Accent, name and mark, every word, the 3D form and tile forms, the picker items,
 ## Checklist
 - [ ] Brief written; one accent in the BRAND block; built with `scripts/build.py`.
 - [ ] No leftover template words ("Marlow", buildings, repairs) unless true for this brand.
+- [ ] Section order comes from this audience's questions; at least three modules are unique to this product; at most three of the five template modules are used.
 - [ ] A 3D form chosen for this product, not the template's default by habit.
 - [ ] Every window shows this product, filled with believable data and no empty panes.
 - [ ] Page is black from top to bottom; accent appears only as light.
