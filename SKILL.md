@@ -80,6 +80,8 @@ Accent, name and mark, every word, the 3D form and tile forms, the picker items,
 - **Don't clone the reference:** no cube of small cubes, no email or developer theme unless the product needs it, no Resend slogans, names or customers.
 
 ## Rules that break the look when missed
+- **Modules you invent** (charts, maps, timelines, grids) sit inside a `.win` with a `.bar` header, not loose on the page. Draw their data in white and greys; the accent marks only the latest or active item. Never a wide band of saturated colour.
+- **Quotes:** name plus a grey role line; four or more go in the edge-cropped `.strip`.
 - **Hero h1:** `.d1` 96px/1 on the homepage only; `.d2` 76.8px/1 on other pages. Two lines at most on desktop.
 - **Section h2:** 56px, tracking -.05em; 1.2 line height on homepages and 1.0 (`.tight`) on feature pages. Two short lines are better than one long one.
 - **Lead:** 18/27, `#a1a4a5`. Card text 14/22, same colour. Pure white only for button labels, names and key UI text.

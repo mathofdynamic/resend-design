@@ -91,7 +91,7 @@ Round outlines for certificates, memberships or guarantees, beside a left-aligne
 ```
 
 ## Story cards
-The only flat colour on the site. Use three cards: charcoal, accent, and a pale relative with dark text. Keep the words large and the rest empty.
+The only flat colour on the site. Use three cards: charcoal, accent, and a pale relative with dark text. Keep the words large and the rest empty. Let the row run to 24px from the page edges (`max-width:1440px;margin:0 auto;padding:0 24px`) under a centred head, with one centred button below.
 ```html
 <div class="g3" style="gap:16px"><a class="story" href="#"><span class="name">Hollin Farms</span><h3>Harvest planned from a tractor seat</h3><span class="more">Read story<i data-i="arrow-right"></i></span></a>
 <a class="story" style="--c:var(--accent);--t:#fff" href="#">…</a><a class="story" style="--c:color-mix(in oklab,var(--art-2) 35%,white);--t:#111" href="#">…</a></div>
