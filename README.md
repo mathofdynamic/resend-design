@@ -9,17 +9,21 @@ Built by fresh agents that had only this skill and a one-paragraph brief, for th
 |---|---|---|
 | ![Dental clinic](examples/dental-clinic.jpg) | ![Language app](examples/language-app.jpg) | ![River trust](examples/river-trust.jpg) |
 
+And one logged-in screen, for an invented bakery group:
+
+![Bakery dashboard](examples/bakery-dashboard.jpg)
+
 The HTML of each example is in [`examples/`](examples/). All names, quotes and figures in them are fictional.
 
 ## How well does it match?
 Blind visual judges compared pages built with this skill against Resend's real pages, ignoring brand and wording.
-Final round: **90.0 / 100 raw, 93.1 calibrated** (Resend's own pages score 96.7 against each other). The pass mark was 90 raw, so this is a narrow pass, within judge noise of about 3 points. Method, controls, every round and known gaps: [VERIFICATION.md](VERIFICATION.md).
+Final round: **90.0 / 100 raw, 93.1 calibrated** (Resend's own pages score 96.7 against each other). The pass mark was 90 raw, so this is a narrow pass, within judge noise of about 3 points. Dashboard screens, judged separately: **91.4 raw, 93.3 calibrated** in one round. Method, controls, every round and known gaps: [VERIFICATION.md](VERIFICATION.md).
 
 ## Install
 ```bash
 git clone https://github.com/mathofdynamic/resend-design ~/.claude/skills/resend-design
 ```
-Then ask for a page, for example: "Build a landing page for a dental clinic called Brightsmile, teal accent, using resend-design."
+Then ask for a page or a dashboard, for example: "Build a landing page for a dental clinic called Brightsmile, teal accent, using resend-design."
 
 ## What adapts and what stays
 | Changes per brand | Stays (the direction) |

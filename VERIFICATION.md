@@ -5,7 +5,7 @@ How we know this skill reproduces Resend's design direction. Made with `design-s
 ## 1. What was captured
 - Public pages discovered: 1112 (135 page templates). 69 were sampled; 67 distinct pages were captured at 1440px and 390px (the other two led to pages already captured). Left out as near-duplicates: about 45 framework/integration pages, investor and partner perk pages, staff profiles, most docs.
 - Eight key pages were also captured losslessly for pixel inspection.
-- Dashboard: none. The skill covers marketing pages only.
+- Dashboard: see section 7.
 - Fonts on the reference: Domaine Display, ABC Favorit, Inter, Commit Mono. Used here: Playfair Display, Familjen Grotesk, Inter, Commit Mono. The two commercial fonts were replaced by the open fonts that two blind judges both ranked first out of six.
 
 ## 2. Method
@@ -42,10 +42,42 @@ Both rounds passed on the raw score. Neither reached the calibrated bar of 95. R
 
 The first language app followed the reference's homepage almost section by section. The skill was changed, not the page, and a new agent rebuilt it from the same brief. The dental clinic and river trust pages were built before that change and were not rebuilt.
 
-## 6. Known gaps
+## 6. Known gaps (marketing)
 - **Type is the weakest dimension.** Every judge noticed that the open serif is wider and higher in contrast, and the open grotesk narrower and slightly heavier, than the commercial originals.
 - 3D objects are less refined than the reference's offline renders: some grain, simpler materials. They need WebGL; without it a plain shaded sphere appears.
 - The original has real customer logos, photographs and dense screenshots. Pages without such material look sparser.
 - The changes made after round 2 are small but were not judged again.
 - The two judges of a page often gave nearly identical scores, so they are less independent than two people would be.
 - Originality was checked by one judge per page. Judges still recognised the hero lighting and the cropped footer name as echoes.
+
+## 7. Dashboard mode
+Added on 2026-12-24. Marketing files (`studio.css`, `studio.js`, the three marketing templates, their references and examples, `build.py`) are unchanged.
+
+**Captured:** 29 logged-in screens at 1440x900 in dark and in light, 27 screens of an empty account, and 6 open states (dialog, drawer, menus, select) in both themes. All were filled with sample data; none of it is in this repository.
+**Not available:** sent items, logs and metrics had no data. Chart series, bars, tooltips and legends are therefore **derived** from the empty chart frame, one sparkline and the marketing windows.
+**Fonts:** Inter and Commit Mono are the reference's own. The page title uses Host Grotesk 500 instead of the commercial face, chosen by the author side by side with ten settings of open fonts, not by blind judges.
+
+**Method:** as in section 2, with single 1440x900 screens: list against list, record against record, settings against settings. Settings were judged in light, the rest in dark. Calibration: two real settings screens. Other site: a different product's list screen.
+
+| round | pages x judges | raw mean | calibrated | lowest page | lowest dimension | calibration | negative | other site |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 3 x 2 | 91.4 | 93.3 | 90.8 | D 88.8 | 97.9 | 10.2 | 41.0 |
+
+| page | T | C | L | Comp | D | G | weighted |
+|---|---|---|---|---|---|---|---|
+| A list, marina, dark | 95 | 92 | 92 | 92 | 88 | 94 | **92.3** |
+| B record, language school, dark | 93 | 90 | 90 | 88 | 91 | 92 | **90.8** |
+| C settings, cold storage, light | 93 | 88 | 93 | 90 | 87 | 92 | **91.0** |
+
+It passed on the raw score (90 or more), not on the calibrated bar of 95. Only one round was run.
+
+**Example:** `examples/bakery-dashboard` (overview, Oddfellow Rye, `#f0b429`), built by a fresh agent after the round 1 fixes: 89.4 from two judges (target 85). Originality judge: yes. It named the shell and the slash-style footer link as the parts that still feel borrowed.
+
+**Changed after round 1 and not judged in a new round:** calmer rules for custom modules, records and settings; sidebar tool icons; title size. The example was built with these. **Changed after the example:** footer link in plain words, 40px gaps on overviews, slightly looser large figures.
+
+**Known gaps**
+- Judges found product-specific modules denser and more colourful than anything in the reference. That is partly the point of the skill and partly a real difference.
+- The title face is close, not identical.
+- Empty-state objects are drawn live and are simpler than the reference's renders; without WebGL the tile stays empty.
+- Empty states, steps, galleries, editors, limits, drawers and the light list were compared by the author only, not by judges.
+- The two judges of a page gave nearly the same scores, so they are not fully independent.

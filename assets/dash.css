@@ -139,10 +139,10 @@ select.d-select{appearance:none;display:block;padding-right:34px;background:var(
 .d-card.bad{border-color:color-mix(in srgb,var(--bad) 30%,var(--bg))}
 .d-plan{display:grid;grid-template-columns:1fr 1fr;padding:0 0 112px;border-bottom:1px solid var(--line);margin-bottom:56px}.d-plan:last-child{border:0;margin:0}.d-plan h2{font:700 20px/28px var(--font);letter-spacing:-.16px}.d-plan p{color:var(--muted);max-width:260px;margin:4px 0 16px}.d-plan h3{font:500 16px/24px var(--font);margin-bottom:14px}
 .d-limit{display:flex;align-items:center;gap:11px;height:51px;border-bottom:1px solid var(--row)}.d-limit:last-child{border:0}.d-limit>:last-child{margin-left:auto}
-.d-two{display:grid;grid-template-columns:1fr 1fr;gap:40px}.d-two>.d-card+.d-card{margin:0}
+.d-two{display:grid;grid-template-columns:1fr 1fr;gap:40px}.d-two>.d-card+.d-card{margin:0}.d-card.metric+.d-card,.d-card.metric+.d-two{margin-top:40px}
 
 /* ---- charts (dash.js draws into .d-chart) ---- */
-.d-figs{display:flex;gap:64px;align-items:flex-start}.d-figs dd,.d-fig{font:400 35px/42px var(--font);letter-spacing:-.64px;margin-top:2px}.d-figs>.end{margin-left:auto;display:flex;gap:8px}
+.d-figs{display:flex;gap:64px;align-items:flex-start}.d-figs dd,.d-fig{font:400 35px/42px var(--font);letter-spacing:-.4px;margin-top:2px}.d-figs>.end{margin-left:auto;display:flex;gap:8px}
 .d-card.metric{padding:20px 20px 24px}.d-chart{position:relative;margin-top:22px;min-height:200px}.d-chart svg{overflow:visible;width:100%}.d-chart text{font:400 11px/1 var(--font);fill:var(--muted)}
 .d-tip{position:absolute;z-index:3;pointer-events:none;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);box-shadow:var(--drop);font-size:12px;line-height:18px;white-space:nowrap;transform:translate(-50%,-100%)}.d-tip b{font-weight:500;margin-left:8px}
 .d-legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:12px;color:var(--muted);margin-top:14px}.d-legend span{display:flex;align-items:center;gap:7px}.d-legend i{width:8px;height:8px;border-radius:3px;background:var(--c,var(--data))}

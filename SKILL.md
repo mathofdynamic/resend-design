@@ -28,7 +28,7 @@ Read `references/dashboard.md` in full, then:
    - [ ] 14px Inter; one title in the title face; no serif, no subtitle under a list title.
    - [ ] Facts and stats without boxes; cards outlined, never filled or nested; one badge column at most.
    - [ ] Believable data in every row, varied where real data varies; 10 or more rows on a list.
-   - [ ] Nothing left of the template's words (Kilnhouse, firings, glazes, shelves, `/handbook`).
+   - [ ] Nothing left of the template's words (Kilnhouse, firings, glazes, shelves, handbook).
    - [ ] No sideways scroll on a phone; name, status and actions stay visible.
 
 **Everything from here on is Marketing mode.**

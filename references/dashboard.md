@@ -22,7 +22,7 @@ The look is constant; the screens are not. Before opening a template write down:
 | Let me make it | full-screen editor |
 
 3. **One module that exists only for this product**, on overview and detail screens: a curve, a floor plan, a route, a dose table, a seating chart. Build it from the same materials: `.d-card`, 1px `--line` hairlines, `--row` inner rules, 12 to 14px text, white and greys, the accent on the live or selected part only: a thin line, a small mark or a dark tint (`color-mix(in srgb,var(--accent) 22%,var(--bg))` with accent text), never rows of solid accent blocks. One marker per state: do not combine a ring, an outline and a fill. Line its inner columns up with the page's four columns, keep text at 12px or more, and leave most of the card empty.
-4. The footer strip's two small actions and the sidebar's three tools: what does this team reach for? Drop what does not exist.
+4. The footer strip's two small actions and the sidebar's three tools: what does this team reach for? Drop what does not exist. Write the footer link in plain words, without a leading slash.
 
 ## 2. Tokens
 | | dark (default) | light (`data-theme="light"`) |
@@ -50,7 +50,7 @@ Inter for everything; Host Grotesk 500 only for the page title; Commit Mono for 
 | Everything else: nav, tables, fields, body | 14/20 | 400; tabs, workspace 600; quiet buttons 500 |
 | Table head | 12/16 | 600, sentence case |
 | Fact and stat labels `dt` | 12/16 | 400, CAPITALS |
-| Large figure | 35/42, -.64px | 400 |
+| Large figure | 35/42, -.4px | 400 |
 | Badge, hint, pager | 12/16 | 500 / 400 / 400 |
 
 ## 4. Measurements
@@ -59,7 +59,7 @@ Inter for everything; Host Grotesk 500 only for the page title; Commit Mono for 
 - **Content:** 43px side padding, title centred 50px from the top, first row of controls at 98px. Content runs full width up to 1240px; steps and onboarding use `.d-wrap.narrow`.
 - **Controls:** 32px high, 12px radius, 8px gaps. One control height everywhere.
 - **Table:** 32px rounded head bar, separate from the rows; rows 57px with a hairline; no outer frame, no zebra, no vertical lines. 13px between toolbar and head.
-- **Cards:** 24px radius, 1px line, page-coloured, 16px padding, 24px apart, 56px footer strip with its button at the left. Never nested, never filled, never shadowed.
+- **Cards:** 24px radius, 1px line, page-coloured, 16px padding, 24px apart (40px on overviews), 56px footer strip with its button at the left. Never nested, never filled, never shadowed.
 - **Shadows:** menus and toasts only.
 
 ## 5. Rules that make it look right
@@ -99,7 +99,7 @@ Every name below is a placeholder.
 ```html
 <section class="d-card metric"><div class="d-figs"><dl><dt class="d-cap">Water used</dt><dd>4,120</dd></dl><dl><dt class="d-cap">On schedule</dt><dd>96%</dd></dl><div class="end"><button class="d-btn">All plots <i data-i="chevron-down"></i></button></div></div>
 <div class="d-chart" data-type="area" data-h="270" data-names="This week,Last week" data-series="[[420,510,480,640,590,720,760],[400,430,470,500,560,580,610]]" data-labels="Mon,Tue,Wed,Thu,Fri,Sat,Sun"></div></section>
-<div class="d-two" style="margin-top:40px"><section class="d-card lit"><span class="d-cap">Pump load</span><div class="d-fig">71%</div><div class="d-chart" data-type="line" data-h="180" data-unit="%" data-names="Load" data-series="[[40,52,61,58,71]]" data-labels="06:00,09:00,12:00,15:00,18:00"></div></section>
+<div class="d-two"><section class="d-card lit"><span class="d-cap">Pump load</span><div class="d-fig">71%</div><div class="d-chart" data-type="line" data-h="180" data-unit="%" data-names="Load" data-series="[[40,52,61,58,71]]" data-labels="06:00,09:00,12:00,15:00,18:00"></div></section>
 <section class="d-card lit"><span class="d-cap">Alerts</span><div class="d-fig">9</div><div class="d-chart" data-type="bars" data-h="180" data-names="Solved,Open" data-series="[[2,1,0,3,1],[0,0,1,0,1]]" data-labels="Mon,Tue,Wed,Thu,Fri"></div></section></div>
 ```
 
