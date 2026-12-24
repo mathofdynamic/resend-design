@@ -1,6 +1,6 @@
 # resend-design
 
-A design-direction skill for AI coding agents (Claude Code and others that read `SKILL.md`). It makes landing pages in a style modeled on **Resend**'s marketing site for **any brand and product**: pure black pages, a large high-contrast serif title beside a rendered dark 3D object, tight grotesk headlines that fade from white to grey, glass buttons, hairline frames that dissolve, and one accent used only as light. It does not copy Resend's content or brand.
+A design-direction skill for AI coding agents (Claude Code and others that read `SKILL.md`). It makes landing pages and product dashboards in a style modeled on **Resend** for **any brand and product**. Landing pages: pure black pages, a large high-contrast serif title beside a rendered dark 3D object, tight grotesk headlines that fade from white to grey, glass buttons, hairline frames that dissolve, and one accent used only as light. Dashboards: a quiet flat console, dark or light, with hairlines, airy tables and one main button. It does not copy Resend's content or brand.
 
 ## Examples
 Built by fresh agents that had only this skill and a one-paragraph brief, for three unrelated, invented brands:
@@ -32,11 +32,11 @@ Then ask for a page, for example: "Build a landing page for a dental clinic call
 
 ## Contents
 - `SKILL.md`: workflow, composition rule, page recipes, rules, checklist
-- `assets/`: `studio.css`, `studio.js` (icons, tabs and the WebGL object renderer), templates for homepage, feature and pricing pages
-- `references/`: measured design rules, section patterns, 3D objects
+- `assets/`: marketing: `studio.css`, `studio.js` (icons, tabs and the WebGL object renderer), templates for homepage, feature and pricing pages; dashboard: `dash.css`, `dash.js` (icons, menus, dialogs, tables, charts, empty-state objects), templates for a list, a record and settings
+- `references/`: measured design rules, section patterns, 3D objects, dashboard rules and snippets
 - `scripts/build.py`: inlines the assets into a page
 
-Marketing pages only. There is no dashboard mode.
+The two modes have separate stylesheets and are never mixed.
 
 ## Disclaimer
 Not affiliated with or endorsed by Resend. This skill describes a visual direction in original code; it contains no Resend logos, copy, images or proprietary fonts. Fonts load from Google Fonts and jsDelivr. Use it to make your own brand look great, not to imitate Resend.

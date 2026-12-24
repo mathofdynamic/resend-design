@@ -1,6 +1,6 @@
 ---
 name: resend-design
-description: A dark "photo studio" design direction for landing pages, modeled on Resend's marketing site and adapted to ANY brand. Pure black pages, large high-contrast serif titles and tight grotesk headlines with a white-to-grey diagonal fade, one rendered dark 3D object lit from the upper right, glass buttons with a faint warm gradient, hairline frames that dissolve into black, thin lines of light on top edges, real product windows that melt away at the bottom, and a single accent used only as light. Use when building a landing page, marketing site, homepage, product/feature, pricing, contact/enterprise or signup page and no other design system is specified, when the user wants a "Resend-like" or premium black look, or when this skill is named. It produces the user's own brand and content in this style, never a copy of Resend. Marketing pages only; it has no dashboard mode.
+description: A design direction for landing pages and product dashboards, modeled on Resend and adapted to ANY brand. Marketing mode is a dark "photo studio": pure black pages, high-contrast serif titles, grotesk headlines that fade from white to grey, one rendered 3D object, glass buttons, hairline frames that dissolve, and one accent used only as light. Dashboard mode is a quiet flat console, dark or light: hairline sidebar, pill tabs, airy tables, outlined cards, one white (or black) main button, tinted status badges, charts in one accent. Use when building a landing page, homepage, product, pricing, contact or signup page, or a dashboard, admin, record, settings or onboarding screen, and no other design system is specified, when the user wants a "Resend-like" or premium black look, or when this skill is named. It produces the user's own brand and content in this style, never a copy of Resend.
 ---
 
 # Studio design direction (modeled on Resend)
@@ -13,7 +13,25 @@ The idea in one line: **a black photo studio**. The page is unlit. Type, a few h
 | The user wants | Use |
 |---|---|
 | A page that sells or explains | This file, `assets/studio.css`, `assets/studio.js`, a template from `assets/`, `references/sections.md`, `references/design-rules.md`, `references/objects.md` |
-| A logged-in dashboard, admin or settings UI | Not covered. Say so. Do not stretch these marketing rules over an application. |
+| A logged-in screen: dashboard, list, record, settings, billing, onboarding, editor, internal tool | **Dashboard mode**: go to the section below. `references/dashboard.md`, `assets/dash.css`, `assets/dash.js`, `assets/template-dashboard.html` (list or overview), `assets/template-detail.html` (one record), `assets/template-settings.html` |
+| Both | Separate files. Never load `studio.css` and `dash.css` on the same page. |
+
+Records of the user's own data, or a signed-in state, mean Dashboard. Words addressed to a future customer mean Marketing.
+
+## Dashboard mode
+Read `references/dashboard.md` in full, then:
+1. **Compose first.** Name the product's five nouns, the one question this screen answers, and one module that exists only for this product. The sidebar, columns, facts, tabs and settings come from those, never from the template's or the reference's list. A console with the reference's menu and new nouns is a copy, and fails.
+2. Copy the closest template, set `--accent` in the BRAND block and `data-theme` (`dark` by default, `light` on request or for bright workplaces). Leave the PASTE markers alone. Rewrite every word, menu and dialog.
+3. Build overviews, empty states, steps, galleries, limits and editors from the snippets in `references/dashboard.md`. Page-specific CSS uses the `--` variables only.
+4. Run `scripts/build.py`, then screenshot at 1440x900 and 390px, open one menu and one dialog, and check:
+   - [ ] One main button; it is white (black in light). The accent appears only in the workspace tile, data and switches.
+   - [ ] 14px Inter; one title in the title face; no serif, no subtitle under a list title.
+   - [ ] Facts and stats without boxes; cards outlined, never filled or nested; one badge column at most.
+   - [ ] Believable data in every row, varied where real data varies; 10 or more rows on a list.
+   - [ ] Nothing left of the template's words (Kilnhouse, firings, glazes, shelves, `/handbook`).
+   - [ ] No sideways scroll on a phone; name, status and actions stay visible.
+
+**Everything from here on is Marketing mode.**
 
 ## Step 1: brand brief (write it down before building)
 - **Brand:** name, logo (theirs, or a simple solid mark + wordmark), and **one accent** set in the BRAND block (`--accent`). Pick a saturated, mid-to-light colour: it has to glow on black. Dark brand colours: use a lighter relative for `--accent`.

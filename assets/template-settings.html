@@ -1,0 +1,62 @@
+<!doctype html>
+<!-- data-theme: "dark" (default) or "light". Add data-remember to keep the visitor's own choice. -->
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Settings · Kilnhouse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400&family=Host+Grotesk:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/commit-mono@5/400.css">
+<style>
+/* >>> PASTE assets/dash.css HERE (whole file, unchanged) <<< */
+</style>
+<style>
+/* BRAND: one accent. It colours the workspace tile, charts, rings and switches. Buttons stay black and white. Page-specific CSS goes here too. */
+:root{--accent:#ff8a4c}
+</style>
+</head>
+<body>
+<div class="d-app">
+  <!-- ROLE: sidebar. Replace the groups with this product's own areas: 5 to 11 items in 1 to 4 groups, split by a rule. Never reuse these words. -->
+  <aside class="d-side" aria-label="Main">
+    <button class="d-team" data-menu="#m-team" aria-haspopup="menu"><span class="d-mark">K</span><span>Kilnhouse</span><i data-i="chevron-down"></i></button>
+    <nav class="d-nav">
+    <a href="#"><i data-i="home"></i>Today</a>
+    <a href="#"><i data-i="flame"></i>Firings</a>
+    <a href="#"><i data-i="layers"></i>Shelves</a>
+    <hr>
+    <a href="#"><i data-i="team"></i>Members</a>
+    <a href="#"><i data-i="calendar"></i>Classes</a>
+    <a href="#"><i data-i="cup"></i>Glazes</a>
+    <a href="#"><i data-i="card"></i>Payments</a>
+    <hr>
+    <a href="#"><i data-i="bars3"></i>Reports</a>
+    <a href="#" aria-current="page"><i data-i="gear"></i>Settings</a>
+    </nav>
+    <div class="d-tools"><button data-theme-toggle aria-label="Switch theme"><i data-i="monitor"></i></button><button aria-label="What is new"><i data-i="bulb"></i></button><button aria-label="Help"><i data-i="help"></i></button></div>
+  </aside>
+  <main class="d-main"><div class="d-wrap">
+    <header class="d-head"><h1>Settings</h1></header>
+    <!-- ROLE: settings areas as tabs, 3 to 7. Rename to what this product really lets people set. -->
+    <div class="d-bar wide"><nav class="d-tabs"><a href="#">Studio</a><a class="on" aria-current="page" href="#">Membership</a><a href="#">Kilns</a><a href="#">Team</a><a href="#">Alerts</a></nav></div>
+
+    <!-- ROLE: one card per decision. Title 16px, content, then a footer strip with one quiet button at the left. Three or four cards are enough. -->
+    <section class="d-card"><h2>Plans on offer</h2>
+      <div class="d-rows"><div><span class="grow">Full member</span><span class="v">96 people</span><span class="v">$120 / mo</span><button class="d-more" aria-label="Edit Full member"><i data-i="more"></i></button></div><div><span class="grow">Evenings</span><span class="v">38 people</span><span class="v">$75 / mo</span><button class="d-more" aria-label="Edit Evenings"><i data-i="more"></i></button></div></div>
+      <footer><button class="d-btn">Add a plan</button></footer></section>
+    <section class="d-card text"><h2>Late payments</h2><p>Members get a reminder after 3 days. After 14 days their shelf is released to the waiting list.</p><footer><button class="d-btn">Change timing</button></footer></section>
+    <form class="d-card" onsubmit="return false"><h2>Receipts</h2><label class="d-field"><span>Receipts are sent from:</span><input class="d-input" value="hello@example.com"></label><footer><button class="d-btn" disabled>Save</button></footer></form>
+    <!-- ROLE: on and off choices: sentence on the left, switch on the right. -->
+    <section class="d-card"><h2>Members can</h2><div class="d-rows"><label><span class="grow">Book the wheel room<small>Up to 7 days ahead, 2 hours a day</small></span><input class="d-switch" type="checkbox" role="switch" checked></label><label><span class="grow">Bring a guest<small>One guest per visit</small></span><input class="d-switch" type="checkbox" role="switch"></label></div></section>
+  </div></main>
+</div>
+<!-- ROLE: footer strip. Left: one quiet utility link in mono. Right: one helper action. Use what this product has (guide, status, shortcuts, support). -->
+<footer class="d-foot"><a href="#"><i data-i="book"></i>/handbook</a><button><i data-i="plus"></i>Log a firing</button></footer>
+
+<div class="d-menu" id="m-team" style="width:219px" hidden><small>Studio</small><button aria-checked="true">Kilnhouse</button><button><i data-i="plus"></i>Add a studio</button><hr><small>ida@example.com</small><a href="#"><i data-i="user"></i>My profile</a><a href="#"><i data-i="logout"></i>Log out</a></div>
+
+<script>
+/* >>> PASTE assets/dash.js HERE <<< */
+</script>
+</body>
+</html>

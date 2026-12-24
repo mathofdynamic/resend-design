@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- data-theme: "dark" (default) or "light". Add data-remember to keep the visitor's own choice. -->
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glaze load 212 · Kilnhouse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400&family=Host+Grotesk:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/commit-mono@5/400.css">
+<style>
+/* >>> PASTE assets/dash.css HERE (whole file, unchanged) <<< */
+</style>
+<style>
+/* BRAND: one accent. It colours the workspace tile, charts, rings and switches. Buttons stay black and white. Page-specific CSS goes here too. */
+:root{--accent:#ff8a4c}
+</style>
+</head>
+<body>
+<div class="d-app">
+  <!-- ROLE: sidebar. Replace the groups with this product's own areas: 5 to 11 items in 1 to 4 groups, split by a rule. Never reuse these words. -->
+  <aside class="d-side" aria-label="Main">
+    <button class="d-team" data-menu="#m-team" aria-haspopup="menu"><span class="d-mark">K</span><span>Kilnhouse</span><i data-i="chevron-down"></i></button>
+    <nav class="d-nav">
+    <a href="#"><i data-i="home"></i>Today</a>
+    <a href="#" aria-current="page"><i data-i="flame"></i>Firings</a>
+    <a href="#"><i data-i="layers"></i>Shelves</a>
+    <hr>
+    <a href="#"><i data-i="team"></i>Members</a>
+    <a href="#"><i data-i="calendar"></i>Classes</a>
+    <a href="#"><i data-i="cup"></i>Glazes</a>
+    <a href="#"><i data-i="card"></i>Payments</a>
+    <hr>
+    <a href="#"><i data-i="bars3"></i>Reports</a>
+    <a href="#"><i data-i="gear"></i>Settings</a>
+    </nav>
+    <div class="d-tools"><button data-theme-toggle aria-label="Switch theme"><i data-i="monitor"></i></button><button aria-label="What is new"><i data-i="bulb"></i></button><button aria-label="Help"><i data-i="help"></i></button></div>
+  </aside>
+  <main class="d-main"><div class="d-wrap">
+    <!-- ROLE: identity. d-ava lg (initial) for a person, d-tile lg (icon) for a thing. Small grey kind above the name. Actions are quiet icon buttons; add one primary only if the record waits for a decision. -->
+    <header class="d-id"><span class="d-tile lg"><i data-i="flame"></i></span><div><span class="k">Firing</span><h1>Glaze load 212</h1></div><div class="acts"><button class="d-btn icon" aria-label="Print shelf list"><i data-i="doc"></i></button><button class="d-btn icon" data-menu="#m-rec" data-align="end" aria-label="More"><i data-i="more"></i></button></div></header>
+
+    <!-- ROLE: key facts, 4 across, no box. Label in small capitals, plain value; one status badge; ids in d-code. -->
+    <dl class="d-facts"><div><dt>Kiln</dt><dd><a class="d-link" href="#">Big Bertha</a></dd></div><div><dt>Started</dt><dd>Today, 06:40</dd></div><div><dt>Status</dt><dd><span class="d-badge warn">Cooling</span></dd></div><div><dt>Load number</dt><dd><span class="d-code"><span>KH-2026-0212-BB</span><button data-copy="KH-2026-0212-BB" aria-label="Copy"><i data-i="copy"></i></button></span></dd></div>
+      <div><dt>Loaded by</dt><dd><a class="d-link" href="#">Marcus Bell</a></dd></div><div><dt>Glazes</dt><dd><a class="d-link" href="#">Tenmoku</a><a class="d-link" href="#">Chun blue</a></dd></div><div><dt>Pieces</dt><dd>64</dd></div><div><dt>Broken</dt><dd class="none">None reported</dd></div></dl>
+
+    <!-- ROLE: the one thing this record is really about. For a firing it is the curve; for another record a document, a map, a list of lines, a conversation. Drop it if facts and activity say it all. -->
+    <section class="d-sec"><h2>Temperature</h2><div class="d-card metric"><div class="d-chart" data-type="area" data-h="180" data-unit="°" data-names="Kiln,Plan" data-series="[[20,160,420,780,1040,1210,1248,1230,1060,860],[20,180,450,760,1020,1200,1250,1240,1080,880]]" data-labels="06:40,07:40,08:40,09:40,10:40,11:40,12:40,13:40,14:40,15:40"></div></div></section>
+
+    <!-- ROLE: what happened, newest first. Sentence, linked thing in white, time in grey. -->
+    <section class="d-sec"><h2>Activity</h2><ul class="d-line"><li><i data-i="out"></i><span>Cooling started at <b>1,248°</b></span><span>3h ago</span></li><li><i data-i="out"></i><span>Cone 10 reached, confirmed by <b>Ida Lindholm</b></span><span>3h ago</span></li><li><span class="o"></span><span>Firing started</span><span>9h ago</span></li></ul>
+      <p class="d-note">The kiln reports its temperature once a minute.</p></section>
+  </div></main>
+</div>
+<!-- ROLE: footer strip. Left: one quiet utility link in mono. Right: one helper action. Use what this product has (guide, status, shortcuts, support). -->
+<footer class="d-foot"><a href="#"><i data-i="book"></i>/handbook</a><button><i data-i="plus"></i>Log a firing</button></footer>
+
+<div class="d-menu" id="m-team" style="width:219px" hidden><small>Studio</small><button aria-checked="true">Kilnhouse</button><button><i data-i="plus"></i>Add a studio</button><hr><small>ida@example.com</small><a href="#"><i data-i="user"></i>My profile</a><a href="#"><i data-i="logout"></i>Log out</a></div>
+<div class="d-menu" id="m-rec" hidden><a href="#"><i data-i="edit"></i>Edit firing</a><button><i data-i="copy"></i>Repeat this load</button><hr><button class="danger"><i data-i="trash"></i>Stop firing</button></div>
+<script>
+/* >>> PASTE assets/dash.js HERE <<< */
+</script>
+</body>
+</html>

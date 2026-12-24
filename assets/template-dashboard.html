@@ -1,0 +1,89 @@
+<!doctype html>
+<!-- data-theme: "dark" (default) or "light". Add data-remember to keep the visitor's own choice. -->
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Members · Kilnhouse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400&family=Host+Grotesk:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/commit-mono@5/400.css">
+<style>
+/* >>> PASTE assets/dash.css HERE (whole file, unchanged) <<< */
+</style>
+<style>
+/* BRAND: one accent. It colours the workspace tile, charts, rings and switches. Buttons stay black and white. Page-specific CSS goes here too. */
+:root{--accent:#ff8a4c}
+</style>
+</head>
+<body>
+<div class="d-app">
+  <!-- ROLE: sidebar. Replace the groups with this product's own areas: 5 to 11 items in 1 to 4 groups, split by a rule. Never reuse these words. -->
+  <aside class="d-side" aria-label="Main">
+    <button class="d-team" data-menu="#m-team" aria-haspopup="menu"><span class="d-mark">K</span><span>Kilnhouse</span><i data-i="chevron-down"></i></button>
+    <nav class="d-nav">
+    <a href="#"><i data-i="home"></i>Today</a>
+    <a href="#"><i data-i="flame"></i>Firings</a>
+    <a href="#"><i data-i="layers"></i>Shelves</a>
+    <hr>
+    <a href="#" aria-current="page"><i data-i="team"></i>Members</a>
+    <a href="#"><i data-i="calendar"></i>Classes</a>
+    <a href="#"><i data-i="cup"></i>Glazes</a>
+    <a href="#"><i data-i="card"></i>Payments</a>
+    <hr>
+    <a href="#"><i data-i="bars3"></i>Reports</a>
+    <a href="#"><i data-i="gear"></i>Settings</a>
+    </nav>
+    <div class="d-tools"><button data-theme-toggle aria-label="Switch theme"><i data-i="monitor"></i></button><button aria-label="What is new"><i data-i="bulb"></i></button><button aria-label="Help"><i data-i="help"></i></button></div>
+  </aside>
+  <main class="d-main"><div class="d-wrap">
+    <header class="d-head"><h1>Members</h1><!-- No tabs on this screen? Put the buttons of the bar below here, after <span class="grow"></span>, and drop the bar. --></header>
+
+    <!-- ROLE: views of the same records on the left, the one main action on the right. -->
+    <div class="d-bar"><nav class="d-tabs"><a class="on" aria-current="page" href="#">Everyone</a><a href="#">Waiting list</a><a href="#">Shelves</a></nav>
+      <button class="d-btn primary" data-open="#dlg-add"><i data-i="plus"></i>Add member</button><button class="d-btn icon" aria-label="Import members"><i data-i="upload"></i></button></div>
+
+    <!-- ROLE: 3 or 4 plain facts about the whole list, optionally one sparkline. Drop when the numbers do not help anyone decide. -->
+    <dl class="d-stats spark" style="--n:4"><div><dt>Members</dt><dd>148</dd></div><div><dt>Shelves free</dt><dd>6</dd></div><div><dt>Payments due</dt><dd>2</dd></div><div><dt>Visits</dt><dd><svg class="d-spark" data-points="22,26,24,31,29,34,33,38,36,44"></svg></dd></div></dl>
+
+    <!-- ROLE: search first and widest, then 1 to 3 filters, then one icon action. -->
+    <div class="d-toolbar"><label class="d-search"><i data-i="search"></i><input data-filter aria-label="Search members" placeholder="Search by name or shelf..."></label>
+      <button class="d-select" data-menu="#m-plan" data-pick data-col="1" aria-haspopup="menu"><span>All plans</span><i data-i="chevron-down"></i></button><button class="d-select" data-menu="#m-status" data-pick data-col="3" aria-haspopup="menu"><span>All statuses</span><i data-i="chevron-down"></i></button><button class="d-btn icon" aria-label="Download" data-toast="Member list downloaded"><i data-i="download"></i></button></div>
+
+    <!-- ROLE: the records. Name first (avatar for people, d-tile icon for things), status as a badge, time right-aligned, a more menu last. Add class "opt" to columns that may go on phones. -->
+    <table class="d-table" data-table><thead><tr><th>Name</th><th class="opt">Plan</th><th class="opt">Shelf</th><th>Status</th><th class="r opt">Last visit</th><th class="act"></th></tr></thead>
+      <tbody>
+        <tr><td><div class="who"><span class="d-ava">I</span><a class="d-link" href="#">Ida Lindholm</a></div></td><td class="opt">Full member</td><td class="opt">Shelf 14</td><td><span class="d-badge ok">Active<b>3</b></span></td><td class="r opt">Today</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Ida Lindholm"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">M</span><a class="d-link" href="#">Marcus Bell</a></div></td><td class="opt">Full member</td><td class="opt">Shelf 02</td><td><span class="d-badge ok">Active<b>1</b></span></td><td class="r opt">Today</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Marcus Bell"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">Y</span><a class="d-link" href="#">Yara Nasser</a></div></td><td class="opt">Evenings</td><td class="opt">Shelf 21</td><td><span class="d-badge ok">Active<b>5</b></span></td><td class="r opt">Yesterday</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Yara Nasser"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">T</span><a class="d-link" href="#">Tom Achterberg</a></div></td><td class="opt">Evenings</td><td class="opt"><span class="dim">-</span></td><td><span class="d-badge warn">Payment due</span></td><td class="r opt">2 days ago</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Tom Achterberg"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">P</span><a class="d-link" href="#">Priya Raman</a></div></td><td class="opt">Full member</td><td class="opt">Shelf 09</td><td><span class="d-badge ok">Active<b>2</b></span></td><td class="r opt">2 days ago</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Priya Raman"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">J</span><a class="d-link" href="#">Jonas Weir</a></div></td><td class="opt">Full member</td><td class="opt">Shelf 17</td><td><span class="d-badge ok">Active<b>4</b></span></td><td class="r opt">3 days ago</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Jonas Weir"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">C</span><a class="d-link" href="#">Celeste Moreau</a></div></td><td class="opt">Class pass</td><td class="opt"><span class="dim">-</span></td><td><span class="d-badge ">Paused</span></td><td class="r opt">2 weeks ago</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Celeste Moreau"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">O</span><a class="d-link" href="#">Owen Tully</a></div></td><td class="opt">Evenings</td><td class="opt">Shelf 05</td><td><span class="d-badge ok">Active<b>1</b></span></td><td class="r opt">3 days ago</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Owen Tully"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">H</span><a class="d-link" href="#">Hana Sato</a></div></td><td class="opt">Full member</td><td class="opt">Shelf 11</td><td><span class="d-badge ok">Active<b>2</b></span></td><td class="r opt">4 days ago</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Hana Sato"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">R</span><a class="d-link" href="#">Rafael Costa</a></div></td><td class="opt">Evenings</td><td class="opt">Shelf 26</td><td><span class="d-badge bad">Overdue</span></td><td class="r opt">3 weeks ago</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Rafael Costa"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">G</span><a class="d-link" href="#">Greta Holm</a></div></td><td class="opt">Full member</td><td class="opt">Shelf 08</td><td><span class="d-badge ok">Active<b>6</b></span></td><td class="r opt">5 days ago</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Greta Holm"><i data-i="more"></i></button></td></tr>
+        <tr><td><div class="who"><span class="d-ava">B</span><a class="d-link" href="#">Ben Okoro</a></div></td><td class="opt">Class pass</td><td class="opt"><span class="dim">-</span></td><td><span class="d-badge ok">Active<b>1</b></span></td><td class="r opt">6 days ago</td><td class="act"><button class="d-more" data-menu="#m-row" aria-label="Actions for Ben Okoro"><i data-i="more"></i></button></td></tr>
+      </tbody></table>
+    <p class="muted" data-none hidden style="padding:32px 0;text-align:center">No member matches this search.</p>
+    <div class="d-pager">Page 1 – 4 of 148 members – <button data-menu="#m-per" data-pick><span>40 items</span><i data-i="chevron-down"></i></button></div>
+  </div></main>
+</div>
+<!-- ROLE: footer strip. Left: one quiet utility link in mono. Right: one helper action. Use what this product has (guide, status, shortcuts, support). -->
+<footer class="d-foot"><a href="#"><i data-i="book"></i>/handbook</a><button><i data-i="plus"></i>Log a firing</button></footer>
+
+<div class="d-menu" id="m-team" style="width:219px" hidden><small>Studio</small><button aria-checked="true">Kilnhouse</button><button><i data-i="plus"></i>Add a studio</button><hr><small>ida@example.com</small><a href="#"><i data-i="user"></i>My profile</a><a href="#"><i data-i="logout"></i>Log out</a></div>
+<div class="d-menu" id="m-row" hidden><a href="#"><i data-i="edit"></i>Edit member</a><hr><button class="danger" data-toast="Member removed"><i data-i="trash"></i>Remove member</button></div>
+<div class="d-menu" id="m-plan" hidden><button aria-checked="true">All plans</button><small>Plans</small><button>Full member</button><button>Evenings</button><button>Class pass</button><hr><a href="#" data-keep>Manage plans</a></div>
+<div class="d-menu" id="m-status" hidden><button aria-checked="true">All statuses</button><button>Active</button><button>Payment due</button><button>Paused</button></div>
+<div class="d-menu" id="m-per" hidden><button aria-checked="true">40 items</button><button>80 items</button></div>
+<dialog class="d-dialog" id="dlg-add" aria-labelledby="dlg-t"><form method="dialog"><header><h2 id="dlg-t">Add member</h2><button class="x" type="button" data-close aria-label="Close"><i data-i="close"></i></button></header>
+  <label class="d-field"><span>Name</span><input class="d-input" placeholder="First and last name" autofocus></label>
+  <label class="d-field"><span>Note</span><textarea class="d-input" placeholder="Anything the studio should know"></textarea></label>
+  <label class="d-field"><span>Plan <i data-i="info"></i></span><select class="d-select"><option>Full member</option><option>Evenings</option><option>Class pass</option></select><small>The first month is charged today.</small></label>
+  <footer><button class="d-btn primary" data-toast="Member added">Add <kbd>Ctrl</kbd><kbd>↵</kbd></button><button class="d-btn" type="button" data-close>Cancel <kbd>Esc</kbd></button></footer></form></dialog>
+<script>
+/* >>> PASTE assets/dash.js HERE <<< */
+</script>
+</body>
+</html>
