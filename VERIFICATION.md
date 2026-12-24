@@ -55,7 +55,7 @@ Added on 2026-12-24. Marketing files (`studio.css`, `studio.js`, the three marke
 
 **Captured:** 29 logged-in screens at 1440x900 in dark and in light, 27 screens of an empty account, and 6 open states (dialog, drawer, menus, select) in both themes. All were filled with sample data; none of it is in this repository.
 **Not available:** sent items, logs and metrics had no data. Chart series, bars, tooltips and legends are therefore **derived** from the empty chart frame, one sparkline and the marketing windows.
-**Fonts:** Inter and Commit Mono are the reference's own. The page title uses Host Grotesk 500 instead of the commercial face, chosen by the author side by side with ten settings of open fonts, not by blind judges.
+**Fonts:** Inter and Commit Mono are the reference's own. The page title uses Host Grotesk 500 instead of the commercial face, chosen by the author from eleven settings of nine open fonts shown side by side, not by blind judges.
 
 **Method:** as in section 2, with single 1440x900 screens: list against list, record against record, settings against settings. Settings were judged in light, the rest in dark. Calibration: two real settings screens. Other site: a different product's list screen.
 
@@ -71,7 +71,7 @@ Added on 2026-12-24. Marketing files (`studio.css`, `studio.js`, the three marke
 
 It passed on the raw score (90 or more), not on the calibrated bar of 95. Only one round was run.
 
-**Example:** `examples/bakery-dashboard` (overview, Oddfellow Rye, `#f0b429`), built by a fresh agent after the round 1 fixes: 89.4 from two judges (target 85). Originality judge: yes. It named the shell and the slash-style footer link as the parts that still feel borrowed.
+**Example:** `examples/bakery-dashboard` (overview, Oddfellow Rye, `#f0b429`), built by a fresh agent after the round 1 fixes: 89.3 from two judges (target 85). Originality judge: yes. It named the shell and the slash-style footer link as the parts that still feel borrowed.
 
 **Changed after round 1 and not judged in a new round:** calmer rules for custom modules, records and settings; sidebar tool icons; title size. The example was built with these. **Changed after the example:** footer link in plain words, 40px gaps on overviews, slightly looser large figures.
 
