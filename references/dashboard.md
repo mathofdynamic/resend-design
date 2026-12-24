@@ -21,7 +21,7 @@ The look is constant; the screens are not. Before opening a template write down:
 | How do I set it up? | steps |
 | Let me make it | full-screen editor |
 
-3. **One module that exists only for this product**, on overview and detail screens: a curve, a floor plan, a route, a dose table, a seating chart. Build it from the same materials: `.d-card`, 1px `--line` hairlines, `--row` inner rules, 12 to 14px text, white and greys, the accent on the live or selected part only.
+3. **One module that exists only for this product**, on overview and detail screens: a curve, a floor plan, a route, a dose table, a seating chart. Build it from the same materials: `.d-card`, 1px `--line` hairlines, `--row` inner rules, 12 to 14px text, white and greys, the accent on the live or selected part only: a thin line, a small mark or a dark tint (`color-mix(in srgb,var(--accent) 22%,var(--bg))` with accent text), never rows of solid accent blocks. One marker per state: do not combine a ring, an outline and a fill. Line its inner columns up with the page's four columns, keep text at 12px or more, and leave most of the card empty.
 4. The footer strip's two small actions and the sidebar's three tools: what does this team reach for? Drop what does not exist.
 
 ## 2. Tokens
@@ -43,7 +43,7 @@ Inter for everything; Host Grotesk 500 only for the page title; Commit Mono for 
 
 | Role | Size/line | Weight |
 |---|---|---|
-| Page title `h1` | 28/34, -.5px | 500, title face |
+| Page title `h1` | 28.5/34, -.4px | 500, title face |
 | Section on a detail page | 20/28 | 500 |
 | Step, limit group, empty title | 20/28 | 600 to 700 |
 | Card title | 16/24 | 600 |
@@ -69,7 +69,10 @@ Inter for everything; Host Grotesk 500 only for the page title; Commit Mono for 
 - The name column is a dashed-underline link (`.d-link`) after a 24px `.d-ava` (people) or 32px `.d-tile` (things). Plain values stay `--text`; an empty value is a dim "-".
 - At most **one badge column**. Badges are flat tinted labels, sentence case, one or two words; a count goes in `<b>`.
 - Numbers and times are right-aligned; times are relative ("9min ago") on lists.
-- Facts and stats have **no boxes**: capitals label, plain value, wide air. Do not turn them into tiles.
+- Facts and stats have **no boxes**: capitals label, plain value, wide air. Do not turn them into tiles. On a list the strip stays one line high (about 60px): label, value, at most one 35px graphic. A module that needs more height belongs on an overview or a detail page, or behind a tab.
+- **Figures larger than the title** (35px) appear on overviews only. On a record use label and value.
+- **Records and settings are calm:** two quiet icon buttons beside a record's name; a white button only when the record waits for a decision. A settings title stands alone, the first card follows the tabs directly, with no facts strip between. Rows are one line where they can be: label left, grey values right, more menu last.
+- Tables show 4 to 6 columns. Leave out what the record page can say; keep the wide gap in the middle.
 - Emptiness is fine. Do not fill the lower half of a detail page with invented panels, and do not add a right rail unless a live preview belongs there (`.d-split`).
 - Icons only from `dash.js`, line, no emoji, no coloured icon chips.
 - Banned: coloured buttons, gradient cards, glow on cards, KPI tiles with coloured icons, donut charts, avatars with random colours, uppercase buttons, badge rows, marketing copy.
